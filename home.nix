@@ -1,9 +1,8 @@
 { pkgs, ... }:
 
 {
-  # TODO: confirm Gage's Linux username (run `whoami` on his PC).
-  home.username = "gage";
-  home.homeDirectory = "/home/gage";
+  home.username = "gagie";
+  home.homeDirectory = "/home/gagie";
 
   home.stateVersion = "26.11";
 
